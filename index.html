@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRYSTIAN LAB | THE FUTURE OF FIDGETS</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root { --accent: #a020f0; --bg: #050505; --card: #111; }
+        body { background: var(--bg); color: white; font-family: 'Inter', sans-serif; margin: 0; scroll-behavior: smooth; }
+        
+        nav { background: rgba(0,0,0,0.8); padding: 15px; position: fixed; width: 100%; top: 0; z-index: 1000; backdrop-filter: blur(10px); display: flex; justify-content: center; gap: 30px; }
+        nav a { color: #888; text-decoration: none; font-weight: bold; font-size: 0.8rem; transition: 0.3s; }
+        nav a:hover { color: var(--accent); }
+
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: radial-gradient(circle at center, #1a0035 0%, #050505 100%); }
+        .hero h1 { font-size: 6rem; margin: 0; font-weight: 900; letter-spacing: -3px; background: linear-gradient(to bottom, #fff, #666); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 1.2rem; color: var(--accent); letter-spacing: 5px; text-transform: uppercase; margin-top: 10px; }
+
+        .section { padding: 100px 20px; max-width: 1200px; margin: auto; }
+        .section-h { font-size: 3rem; text-align: center; margin-bottom: 50px; text-transform: uppercase; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }
+        .card { background: var(--card); border-radius: 30px; padding: 40px; border: 1px solid #222; position: relative; transition: 0.4s; text-align: left; }
+        .card:hover { border-color: var(--accent); box-shadow: 0 0 40px rgba(160,32,240,0.2); }
+        .price { font-size: 2.5rem; font-weight: 900; margin: 20px 0; }
+        .btn { background: #fff; color: #000; padding: 15px; border-radius: 12px; display: block; text-decoration: none; font-weight: bold; text-align: center; transition: 0.3s; text-transform: uppercase; }
+        .btn:hover { background: var(--accent); color: #fff; }
+
+        .faq { background: #0c0c0c; padding: 30px; border-radius: 20px; margin-bottom: 15px; border: 1px solid #222; transition: 0.3s; }
+        .faq:hover { border-color: var(--accent); }
+        .faq strong { color: var(--accent); display: block; margin-bottom: 10px; font-size: 1.2rem; }
+
+        footer { text-align: center; padding: 100px 20px; color: #444; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#produkty">SKLEP</a>
+    <a href="#faq">WYTRZYMAŁOŚĆ</a>
+</nav>
+
+<div class="hero">
+    <h1 data-aos="zoom-in">KRYSTIAN LAB</h1>
+    <p data-aos="fade-up" data-aos-delay="400">PRECISION FIDGETS • NAJWYŻSZA WYTRZYMAŁOŚĆ</p>
+    <a href="#produkty" class="btn" style="margin-top: 50px; width: 220px;">ZOBACZ DROPY</a>
+</div>
+
+<div class="section" id="produkty">
+    <h2 class="section-h" data-aos="fade-up">NAJLEPSZE DROPY</h2>
+    <div class="grid">
+        <div class="card" data-aos="fade-up">
+            <div style="font-size: 4rem; margin-bottom: 20px;">🌀</div>
+            <h3>Keyspinner Pro</h3>
+            <p>Najniższy profil i ultra-gładki obrót. Zastosowane łożysko maszynowe sprawia, że kręci się bez końca.</p>
+            <div class="price">24 PLN</div>
+            <a href="https://www.vinted.pl/member/3152807784" class="btn" target="_blank">BIORĘ KEYSPINNERA</a>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+            <div style="font-size: 4rem; margin-bottom: 20px;">🔘</div>
+            <h3>Klikacz V2</h3>
+            <p>Prawdziwy fidget z mechanicznym switchem. Poczuj każde kliknięcie pod palcem.</p>
+            <div class="price">15 PLN</div>
+            <a href="https://www.vinted.pl/member/3152807784" class="btn" target="_blank">BIORĘ KLIKACZA</a>
+        </div>
+    </div>
+</div>
+
+<div class="section" id="faq">
+    <h2 class="section-h">TESTY WYTRZYMAŁOŚCI (FAQ)</h2>
+    <div class="faq" data-aos="fade-up">
+        <strong>Czy to nie pęknie przy upadku?</strong>
+        Nie ma szans! Breloki są projektowane tak, żeby wytrzymały rzucanie o beton. Drukujemy je z dużą siłą spajania warstw na Bambu Lab X1C.
+    </div>
+</div>
+
+<footer>
+    KRYSTIAN LAB &copy; 2026<br>
+    NAJWYŻSZA JAKOŚĆ WYKONANIA
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 1000, once: false });
+</script>
+</body>
+</html>
